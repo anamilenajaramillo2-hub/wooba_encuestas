@@ -1,0 +1,135 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #281344;
+    padding: 15px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.encabezado {
+    background: #51218B;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.encabezado h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.encabezado p {
+    font-weight: bold;
+    color: #F0E5FF;
+}
+
+.actores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.tarjeta {
+    background: #EEE3FA;
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    min-height: 105px;
+    cursor: pointer;
+    color: #281344;
+    transition: 0.2s;
+}
+
+.tarjeta:hover {
+    background: #E0C9F5;
+    transform: translateY(-3px);
+}
+
+.tarjeta strong,
+.tarjeta small,
+.icono {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.tarjeta strong {
+    font-size: 17px;
+}
+
+.tarjeta small {
+    color: #51218B;
+    font-size: 13px;
+}
+
+.icono {
+    font-size: 23px;
+    color: #51218B;
+}
+
+.zona-encuesta {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: #FAF7FE;
+}
+
+.pregunta {
+    margin: 18px 0;
+}
+
+.pregunta label {
+    display: block;
+    margin: 9px 0;
+}
+
+input, textarea, select {
+    accent-color: #51218B;
+}
+
+textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 10px;
+    border: 1px solid #B99AD9;
+    border-radius: 8px;
+}
+
+.boton-enviar {
+    background: #51218B;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.boton-volver {
+    background: #F6D66B;
+    color: #281344;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .actores {
+        grid-template-columns: 1fr;
+    }
+}

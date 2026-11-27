@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOOBA | Encuestas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <header class="encabezado">
+            <h1>WOOBA</h1>
+            <p>Instrumentos de recolección de información</p>
+        </header>
+
+        <section id="seleccionActores" class="actores">
+
+            <button class="tarjeta" onclick="mostrarEncuesta('usuario')">
+                <span class="icono">♙</span>
+                <strong>Usuario</strong>
+                <small>Propietario</small>
+            </button>
+
+            <button class="tarjeta" onclick="mostrarEncuesta('gestion')">
+                <span class="icono">▤</span>
+                <strong>Gestión</strong>
+                <small>Contenidos</small>
+            </button>
+
+            <button class="tarjeta" onclick="mostrarEncuesta('tecnologia')">
+                <span class="icono">▱</span>
+                <strong>Tecnología</strong>
+                <small>Responsable técnico</small>
+            </button>
+
+        </section>
+
+        <section id="zonaEncuesta" class="zona-encuesta">
+            <p>Selecciona uno de los tres perfiles para comenzar.</p>
+        </section>
+
+    </main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
